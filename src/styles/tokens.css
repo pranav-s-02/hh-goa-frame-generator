@@ -1,0 +1,95 @@
+/* ============================================================
+   HH Goa 2026 — Centralized Design Tokens (Goa-Night Cyber Tech)
+   Authoritative Color, Typography, Glassmorphism, & Layout Tokens.
+   ============================================================ */
+
+@font-face {
+  font-family: 'Imbue';
+  src: url('/assets/fonts/hh-font-1.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Victor Mono';
+  src: url('/assets/fonts/hh-font-2.woff2') format('woff2');
+  font-weight: 100 700;
+  font-display: swap;
+  font-style: normal;
+}
+
+:root {
+  /* ── GOA-NIGHT DIGITAL ART PALETTE ── */
+  --bg-deep: #070a12;
+  --bg-surface: #0b0f19;
+  --bg-surface-elevated: #111827;
+  
+  --cyan-primary: #00f0ff;
+  --cyan-glow: rgba(0, 240, 255, 0.4);
+  --cyan-dim: rgba(0, 240, 255, 0.12);
+
+  --purple-accent: #a855f7;
+  --purple-glow: rgba(168, 85, 247, 0.4);
+  --purple-dim: rgba(168, 85, 247, 0.12);
+
+  --orange-bright: #ff6b00;
+  --orange-glow: rgba(255, 107, 0, 0.4);
+
+  --text-primary: #ffffff;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-dark: #070a12;
+
+  /* Glassmorphism Surface Tokens */
+  --glass-bg: rgba(15, 23, 42, 0.72);
+  --glass-bg-hover: rgba(30, 41, 59, 0.85);
+  --glass-border: rgba(255, 255, 255, 0.1);
+  --glass-border-active: rgba(0, 240, 255, 0.4);
+  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+
+  /* Legacy Aliases for Canvas Backward Compatibility */
+  --color-goa-green: #070a12;
+  --color-goa-green-dark: #03060d;
+  --color-goa-green-light: #0d1322;
+  --color-hh-pink: #a855f7;
+  --color-goa-yellow: #00f0ff;
+  --color-warm-paper: #ffffff;
+  --color-warm-paper-shadow: rgba(0, 240, 255, 0.2);
+  --color-black: #070a12;
+
+  --hh-pink: var(--purple-accent);
+  --hh-yellow: var(--cyan-primary);
+  --hh-green-forest: var(--bg-deep);
+  --hh-cream: var(--text-primary);
+  --hh-black: var(--bg-deep);
+  --hh-charcoal: #0e1422;
+  --hh-graphite: #1e293b;
+  --hh-slate: #64748b;
+  --hh-white: #ffffff;
+
+  /* Typography System */
+  --font-display: 'Anton', 'Archivo Black', 'Imbue', sans-serif;
+  --font-primary: 'Archivo', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Space Mono', 'Victor Mono', monospace;
+
+  /* Spacing Scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+
+  /* Radii */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --duration-fast: 150ms;
+  --duration-normal: 250ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
